@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .legal-section {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 4rem 2rem 5rem;
+    }
+
+    .legal-header { margin-bottom: 3rem; }
+
+    .legal-title {
+        font-family: var(--font-display);
+        font-size: 2.75rem;
+        line-height: 1.15;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-updated {
+        color: var(--ink-muted);
+        font-size: 0.9rem;
+    }
+
+    .legal-intro {
+        color: var(--ink-soft);
+        font-size: 1.05rem;
+        padding-bottom: 2.5rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .legal-block { margin-top: 2.5rem; }
+
+    .legal-heading {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 400;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .legal-block p { color: var(--ink-soft); }
+
+    .legal-block p + p { margin-top: 0.75rem; }
+
+    .legal-block ul {
+        margin: 0.75rem 0 0 1.25rem;
+        color: var(--ink-soft);
+    }
+
+    .legal-block li { margin-bottom: 0.4rem; }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+    <div class="legal-header">
+        <h1 class="legal-title">Terms and Conditions</h1>
+        <p class="legal-updated">Last updated: 8 August 2026</p>
+    </div>
+
+    <p class="legal-intro">
+        These terms govern your use of Spendly, a personal expense tracking
+        service. Please read them carefully before creating an account or
+        recording any expenses.
+    </p>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">1. Acceptance of Terms</h2>
+        <p>
+            By creating a Spendly account or otherwise using the service, you
+            agree to be bound by these Terms and Conditions. If you do not
+            agree with any part of these terms, please do not use Spendly.
+        </p>
+        <p>
+            You must be able to form a binding contract in your jurisdiction in
+            order to use the service. If you are using Spendly on behalf of
+            someone else, you confirm that you have the authority to accept
+            these terms for them.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">2. Use of Service</h2>
+        <p>
+            Spendly is provided for personal, non-commercial use — to help you
+            log expenses, review your spending patterns, and manage your own
+            finances. You are responsible for the accuracy of the information
+            you enter and for keeping your account credentials secure.
+        </p>
+        <p>You agree not to:</p>
+        <ul>
+            <li>Use the service for any unlawful purpose or in violation of any applicable regulation.</li>
+            <li>Attempt to access accounts, data, or systems that do not belong to you.</li>
+            <li>Interfere with, disrupt, or place undue load on the service or its infrastructure.</li>
+            <li>Copy, resell, or redistribute the service without written permission.</li>
+        </ul>
+        <p>
+            We may suspend or terminate access to accounts that breach these
+            terms.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">3. User Data</h2>
+        <p>
+            The expense records, categories, and account details you enter
+            remain yours. We use them to operate the service — to display your
+            transactions, generate summaries, and maintain your account.
+        </p>
+        <p>
+            We do not sell your financial data. We take reasonable measures to
+            protect the information you store with us, but no method of
+            transmission or storage is completely secure, and we cannot
+            guarantee absolute security. You are encouraged to keep your own
+            copies of any records that matter to you.
+        </p>
+        <p>
+            Our handling of personal information is described further in the
+            Privacy Policy.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">4. Limitations of Liability</h2>
+        <p>
+            Spendly is provided "as is" and "as available", without warranties
+            of any kind, whether express or implied. We do not warrant that the
+            service will be uninterrupted, error-free, or that any figures it
+            displays are accurate or complete.
+        </p>
+        <p>
+            Spendly is a record-keeping tool, not financial, tax, accounting, or
+            legal advice. Any decision you make based on information shown in
+            the service is your own.
+        </p>
+        <p>
+            To the fullest extent permitted by law, we are not liable for any
+            indirect, incidental, or consequential losses, or for any loss of
+            data, profits, or savings arising out of your use of — or inability
+            to use — the service.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">5. Changes to Terms</h2>
+        <p>
+            We may update these terms from time to time as the service evolves.
+            When we do, we will revise the "last updated" date at the top of
+            this page, and where the changes are significant we will make a
+            reasonable effort to notify you.
+        </p>
+        <p>
+            Continuing to use Spendly after updated terms take effect means you
+            accept the revised terms. If you do not agree with them, you may
+            stop using the service and close your account at any time.
+        </p>
+    </div>
+</section>
+
+{% endblock %}
