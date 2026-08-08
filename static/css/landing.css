@@ -1,0 +1,200 @@
+/* ------------------------------------------------------------------ */
+/* Landing hero — overrides the base .hero rules in style.css          */
+/* ------------------------------------------------------------------ */
+
+.hero {
+    --hero-green: #3c9068;
+    --hero-green-soft: #dff2e7;
+    --hero-red: #d0453b;
+    --hero-shell: #f7f7f5;
+    --hero-line: #ececea;
+
+    display: block;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3.5rem 2rem 5rem;
+    text-align: center;
+}
+
+/* Badge ------------------------------------------------------------ */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--hero-green-soft);
+    color: var(--hero-green);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;
+    margin-bottom: 2.75rem;
+}
+
+.hero-badge-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--hero-green);
+}
+
+/* Headline --------------------------------------------------------- */
+
+.hero-title {
+    font-family: var(--font-body);
+    font-size: clamp(2.25rem, 6vw, 4.4rem);
+    font-weight: 600;
+    line-height: 1.16;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+}
+
+.hero-title-accent { color: var(--hero-green); }
+
+/* Subtitle --------------------------------------------------------- */
+
+.hero-subtitle {
+    max-width: 620px;
+    margin: 0 auto 2.5rem;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: var(--ink-muted);
+}
+
+/* Actions ---------------------------------------------------------- */
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper-card);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.95rem 1.75rem;
+    border-radius: 10px;
+    transition: background 0.2s;
+}
+
+.hero-btn:hover { background: var(--ink-soft); }
+
+/* Preview panel ---------------------------------------------------- */
+
+.hero-preview {
+    margin-top: 4rem;
+    padding: 1.5rem;
+    background: var(--hero-shell);
+    border: 1px solid var(--hero-line);
+    border-radius: 16px;
+    text-align: left;
+}
+
+.preview-dots {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.25rem 0.5rem 1.25rem;
+}
+
+.preview-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.preview-dot-1 { background: #e58b8b; }
+.preview-dot-2 { background: #edc06a; }
+.preview-dot-3 { background: #8fd4b0; }
+
+/* Stat tiles ------------------------------------------------------- */
+
+.preview-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.stat-tile {
+    background: var(--paper-card);
+    border: 1px solid var(--hero-line);
+    border-radius: 12px;
+    padding: 1.35rem 1.5rem;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+    color: var(--ink-muted);
+    margin-bottom: 0.35rem;
+}
+
+.stat-value {
+    font-family: var(--font-body);
+    font-size: 1.85rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 0.35rem;
+}
+
+.stat-delta { font-size: 0.9rem; color: var(--ink-muted); }
+
+.stat-delta-up { color: var(--hero-red); }
+.stat-delta-good { color: var(--hero-green); }
+
+/* Category bars ---------------------------------------------------- */
+
+.hero-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    margin-top: 1.25rem;
+    padding: 1.6rem 1.5rem;
+    background: var(--paper-card);
+    border: 1px solid var(--hero-line);
+    border-radius: 12px;
+}
+
+.hero-bar-row {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.hero-bar-label {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    text-align: right;
+}
+
+.hero-bar-track {
+    height: 10px;
+    background: var(--hero-line);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.hero-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.hero-bar-food { background: #eaa640; }
+.hero-bar-travel { background: #4a8fd4; }
+.hero-bar-bills { background: #7b6fd0; }
+
+/* Responsive ------------------------------------------------------- */
+
+@media (max-width: 760px) {
+    .hero { padding: 2.5rem 1.25rem 3.5rem; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .preview-stats { grid-template-columns: 1fr; }
+}
