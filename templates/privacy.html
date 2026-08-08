@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+    <div class="legal-header">
+        <h1 class="legal-title">Privacy Policy</h1>
+        <p class="legal-updated">Last updated: 8 August 2026</p>
+    </div>
+
+    <p class="legal-intro">
+        This policy explains what information Spendly collects when you track
+        your expenses, how that information is used, and the choices you have
+        over it.
+    </p>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">1. Data We Collect</h2>
+        <p>We collect only what the service needs in order to work:</p>
+        <ul>
+            <li><strong>Account information</strong> — the name, email address, and password you provide when registering. Passwords are stored in hashed form, never as plain text.</li>
+            <li><strong>Expense records</strong> — the amounts, categories, dates, and descriptions you enter for your own transactions.</li>
+            <li><strong>Technical information</strong> — basic details your browser sends with each request, such as IP address and browser type, along with the session cookie that keeps you signed in.</li>
+        </ul>
+        <p>
+            We do not connect to your bank, and we do not ask for card numbers
+            or account credentials from any financial institution.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">2. How We Use Your Data</h2>
+        <p>Your information is used to:</p>
+        <ul>
+            <li>Create and maintain your account, and keep you signed in securely.</li>
+            <li>Store, display, and filter the expenses you record.</li>
+            <li>Generate the category breakdowns and monthly summaries you see in the app.</li>
+            <li>Diagnose faults, prevent abuse, and keep the service reliable.</li>
+            <li>Send essential service messages, such as password resets or important changes to these policies.</li>
+        </ul>
+        <p>
+            We do not sell your data, and we do not use your expense records to
+            target advertising at you.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">3. Data Storage</h2>
+        <p>
+            Your account and expense records are stored in the application's
+            database and retained for as long as your account remains active.
+            We apply reasonable technical and organisational measures to protect
+            that data against loss, misuse, and unauthorised access.
+        </p>
+        <p>
+            No system is perfectly secure, however, and we cannot guarantee
+            absolute protection. Please choose a strong, unique password and
+            sign out on shared devices.
+        </p>
+        <p>
+            If you close your account, we delete or anonymise your personal data
+            within a reasonable period, except where we are required to keep
+            certain records to comply with the law.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">4. Third Party Services</h2>
+        <p>
+            Spendly relies on a small number of outside providers to run — for
+            example hosting and infrastructure providers, and Google Fonts,
+            which serves the typefaces used on this site. Loading those fonts
+            means your browser makes a request to Google's servers.
+        </p>
+        <p>
+            These providers process data only as needed to deliver their part of
+            the service, and are expected to protect it accordingly. We do not
+            share your expense records with third parties for their own
+            marketing purposes.
+        </p>
+        <p>
+            Any pages we link to are governed by their own privacy policies,
+            which we do not control.
+        </p>
+    </div>
+
+    <div class="legal-block">
+        <h2 class="legal-heading">5. Contact Us</h2>
+        <p>
+            If you have questions about this policy, or you would like to access,
+            correct, or delete the data we hold about you, get in touch:
+        </p>
+        <p class="legal-contact">
+            <a href="mailto:privacy@spendly.example">privacy@spendly.example</a>
+        </p>
+        <p>
+            We aim to respond to privacy requests within 30 days. Your use of the
+            service is also governed by our
+            <a href="{{ url_for('terms') }}">Terms and Conditions</a>.
+        </p>
+    </div>
+</section>
+
+{% endblock %}
