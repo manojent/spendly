@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Bash(python app.py)",
+      "Bash(python -m venv *)",
+      "Bash(pytest *)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(pip list *)",
+      "Bash(pip freeze *)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "Bash(git branch *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}
